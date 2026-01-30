@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>About - Tekken Reborn</title>
+    <link rel="stylesheet" th:href="@{/styles.css}">
+</head>
+<body>
+    <div class="container">
+        <h1 th:text="${gameTitle}">Tekken Reborn</h1>
+        <p th:text="${description}">An epic fighting game where legendary warriors clash...</p>
+
+        <h2>Game Features</h2>
+        <ul>
+            <li>Exciting combo moves</li>
+            <li>Dynamic arenas</li>
+            <li>Legendary characters</li>
+            <li>Multiplayer battles</li>
+        </ul>
+    </div>
+</body>
+</html>
