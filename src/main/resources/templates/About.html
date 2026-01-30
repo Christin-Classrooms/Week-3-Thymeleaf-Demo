@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>About Page</title>
+    <th:block th:insert="fragments/base :: assetsHead"></th:block>
+</head>
+<body>
+
+<nav th:replace="fragments/navbar :: navbar"></nav>
+
+<div class="app-container">
+    <div class="about-card">
+
+        <h1 th:text="${title}">Game name</h1>
+
+        <p th:text="${description}">Game description</p>
+
+        <ul>
+            <li th:each="feature : ${features}" th:text="${feature}">Game feature</li>
+        </ul>
+
+        <img src="https://pixabay.com/get/g5d6c233bdaa28776363bf1df34c8a68b586759a32efa4bc1e6e0caaf8894e7ca57468678f408dcf9bfadcb738db1361a3198f9b52510530d3f4e27d8c1c1a1b672f69b4f6916908e805d2cb7cc5f572e_640.png"
+             alt="Under Construction — Coming Soon">
+    </div>
+</div>
+
+<div th:insert="fragments/base :: assetsScripts"></div>
+</body>
+</html>
