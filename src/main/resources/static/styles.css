@@ -35,3 +35,8 @@ body{
 .navbar-brand{
     font-weight:700;
 }
+
+.gif{
+    width: 250px;
+    height: auto;
+}
