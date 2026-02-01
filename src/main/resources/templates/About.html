@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>About</title>
+    <div th:insert="fragments/base :: assetsHead"></div>
+</head>
+<body>
+
+<nav th:replace="fragments/navbar :: navbar"></nav>
+
+<div class="app-container">
+
+    <header class="app-header about-header">
+        <h1>Tekken Reborn</h1>
+         <p class="about-subtitle">Thoughts from a non–fighting game player</p>
+    </header>
+
+    <div class="players-card about-card">
+        <h2>My Experience</h2>
+        <p>
+            I don't know what Tekken Reborn is, but I have played the Tekken 8 demo.
+            It wasn't bad, but fighting games aren't really my thing. I usually
+            prefer RPGs or crafting survival games where you can build things
+            and explore.
+        </p>
+        <p>
+            That said, I can understand why Tekken is popular. The characters
+            all feel unique, the animations are smooth, and the gameplay feels
+            very fast and competitive. Matches are intense, even when you don’t
+            fully know what you’re doing.
+        </p>
+        <p>
+            My friend is really into fighting games and he loves Tekken so much
+            that he named his bird Yoshimitsu after one of the characters.
+        </p>
+    </div>
+
+</div>
+
+<div th:insert="fragments/base :: assetsScripts"></div>
+</body>
+</html>

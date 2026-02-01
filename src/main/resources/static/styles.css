@@ -35,3 +35,30 @@ body{
 .navbar-brand{
     font-weight:700;
 }
+
+/* About Page Additions */
+
+.about-header h1 {
+    color: var(--brand);
+    margin-bottom: 0.25rem;
+}
+
+.about-subtitle {
+    font-size: 0.95rem;
+    color: #6c757d;
+    margin-top: 0;
+}
+
+.about-card h2 {
+    margin-bottom: 12px;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 6px;
+}
+
+.about-card p {
+    line-height: 1.6;
+}
+
+.about-card p:not(:last-child) {
+    margin-bottom: 12px;
+}
