@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>About Page</title>
+    <div th:insert="fragments/base :: assetsHead"></div>
+</head>
+<body>
+
+    <nav th:replace="fragments/navbar :: navbar"></nav>
+    <div class="app-container text-left">
+        <div class="players-card">
+            <h1>Tekken Reborn</h1>
+           <p>
+            Tekken Reborn is a competitive fighting game that lets players create a personal profile
+            and challenge opponents from around the world. Build your own warrior by choosing
+            unique abilities, combat styles, and special attacks. Complete in battles to gain experience,
+            unlock new skills, and level up your fighter. Face off in intense online matches,
+            and prove your strength as you compete your way to the top.
+        </p>
+        </div>
+        <div class="players-card mt-5">
+            <h1>Development</h1>
+           <p>
+            This application is a class project built by the students of Humber Polytechnic
+            to learn and gain experience using the Java-based framework, Spring Boot. To see the
+            journey and progress of this project, click the link.
+            <a href="https://github.com/Christin-Classrooms">Classroom Repository</a>
+        </p>
+        </div>
+    </div>
+
+    <div th:insert="fragments/base :: assetsScripts"></div>
+</body>
+</html>
