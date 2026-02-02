@@ -1,37 +1,67 @@
-:root{
-    --brand:#0d6efd;
-}
+/*default*/
+
+:root{--brand:#0d6efd}body{background:#f8f9fa;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial}.app-container{max-width:960px;margin:40px auto}.app-header{margin-bottom:20px}.players-card{padding:20px;background:#fff;border-radius:8px;box-shadow:0 6px 18px rgb(0 0 0 / .06)}.status-badge-online{background:#198754;color:#fff;padding:4px 8px;border-radius:12px;font-size:.85rem}.status-badge-offline{background:#dc3545;color:#fff;padding:4px 8px;border-radius:12px;font-size:.85rem}.navbar-brand{font-weight:700}
+
+/*custom*/
 body{
-    background:#f8f9fa;
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    color: #f8f9fa;
+    background-color: #000000; /* Pure Black */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Centers the content vertically */
+    font-family: 'Segoe UI', sans-serif;
 }
-.app-container{
-    max-width:960px;
-    margin:40px auto;
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: #1a1a1a; /* Slightly lighter card background */
+    border-top: 4px solid #ff3e3e; /* The "Tekken Red" accent stripe */
+    border-bottom: 4px solid #ff3e3e;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
 }
-.app-header{
-    margin-bottom:20px;
+
+h1 {
+    font-size: 3rem;
+    text-transform: uppercase;
+    font-style: italic;
+    color: #ffffff;
+    margin-bottom: 20px;
+    letter-spacing: -1px;
+    border-bottom: 1px solid #333;
 }
-.players-card{
-    padding:20px;
-    background:#fff;
-    border-radius:8px;
-    box-shadow:0 6px 18px rgba(0,0,0,0.06);
+.game-title{
+    margin-top: 0;
 }
-.status-badge-online{
-    background: #198754;
-    color: #fff;
-    padding:4px 8px;
-    border-radius:12px;
-    font-size:0.85rem;
+
+h3 {
+    color: #ff3e3e; /* Subheadings in Red */
+    text-transform: uppercase;
+    margin-top: 30px;
 }
-.status-badge-offline{
-    background: #dc3545;
-    color:#fff;
-    padding:4px 8px;
-    border-radius:12px;
-    font-size:0.85rem;
+
+ul {
+    list-style: none; /* Remove boring bullets */
+    padding: 0;
 }
-.navbar-brand{
-    font-weight:700;
+
+li {
+    margin-bottom: 15px;
+    padding-left: 20px;
+    border-left: 2px solid #ff3e3e; /* Red sidebar for list items */
+}
+
+li strong {
+    color: #ffffff;
+    display: block;
+}
+
+.footer {
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: #666;
+    text-align: center;
 }
