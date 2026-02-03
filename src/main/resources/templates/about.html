@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Tekken Reborn</title>
+
+
+    <th:block th:insert="fragments/base :: assetsHead"></th:block>
+</head>
+
+<body>
+
+
+<nav th:replace="fragments/navbar :: navbar"></nav>
+
+<div class="app-container text-center">
+    <div class="players-card">
+        <h1>Tekken Reborn</h1>
+
+        <p class="text-muted">
+            Tekken Reborn is a high-energy fighting game that brings legendary warriors back to the arena
+            with modern visuals and intense combat mechanics.
+        </p>
+
+        <div style="margin-top: 16px; text-align: left;">
+            <h3 style="margin-bottom: 10px;">Game Features</h3>
+            <ul style="line-height: 1.8;">
+                <li>Fast-paced combat with smoother combos and counter moves</li>
+                <li>New arenas and cinematic finishing attacks</li>
+                <li>Competitive modes to challenge friends and online rivals</li>
+            </ul>
+
+            <p style="margin-top: 14px;">
+                With improved graphics, responsive controls, and iconic characters, Tekken Reborn feels
+                exciting for both new players and longtime fans.
+            </p>
+        </div>
+    </div>
+</div>
+
+
+<th:block th:insert="fragments/base :: assetsScripts"></th:block>
+
+</body>
+</html>
+
