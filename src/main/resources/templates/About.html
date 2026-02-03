@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>About Tekken Reborn</title>
+    <div th:insert="fragments/base :: assetsHead"></div>
+</head>
+<body>
+
+    <header>
+        <nav th:replace="fragments/navbar :: navbar"></nav>
+    </header>
+
+    <main class="about-container">
+        <h1>About Tekken Reborn</h1>
+        <p>Tekken Reborn is a community-driven project dedicated to preserving and enhancing the classic Tekken gaming experience.</p>
+        <h2>Our Features</h2>
+        <ul>
+            <li>Comprehensive player database with detailed profiles.</li>
+            <li>Regular updates on tournaments and events.</li>
+            <li>Community forums for discussions and strategy sharing.</li>
+            <li>Resources for new players to learn and improve their skills.</li>
+        </ul>
+        <h2>Join Us</h2>
+        <p>Whether you're a seasoned player or new to the series, there's a place for you here at Tekken Reborn.</p>
+    </main>
+
+    <footer>
+        <div th:insert="fragments/base :: assetsScripts"></div>
+    </footer>
+</body>
+</html>
