@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>About Page</title>
+  <th:block th:replace="fragments/base :: assetsHead"></th:block>
+</head>
+<body class="d-flex flex-column min-vh-100">
+<nav th:replace="fragments/navbar :: navbar"></nav>
+<div class="app-container text-center rounded">
+    <div class="about-card border border-dark border-1 rounded p-4">
+        <h1 class="mb-4"><strong class="text-uppercase" th:text="#{about.title}"></strong></h1>
+        <h1 class="tekken mb-4 text-uppercase" th:text="#{about.subtitle}"></h1>
+        <div class="about-card border-dark">
+            <div class="description-card rounded p-3 m-5">
+                <h3 class="border-bottom p-2 m-3 text-start" th:text="#{about.description}"></h3>
+                <p class="text-secondary lh-lg px-3 text-start" th:text="#{about.description.body}"></p>
+            </div>
+            <div class="features-card rounded p-3 m-5">
+                <h3 class=" border-bottom p-2 m-3 text-start" th:text="#{label.features}">Features</h3>
+                <table class="feature-table w-100 align-middle" style="table-layout: fixed;">
+                    <tbody>
+                    <tr th:each="feature : ${features}">
+                        <td class="text-center py-3" style="width: 40%">
+                            <span class="me-2"></span>
+                            <strong th:text="${feature.name}" class="fs-7 text-uppercase"></strong>
+                        </td>
+                        <td class="pe-5 text-start text-secondary" style="width: 60%">
+                            <small th:text="${feature.description}"></small>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="roster-card rounded p-3 m-5">
+                <h3 class="border-bottom p-3 m-4 text-start" th:text="#{label.roster}"></h3>
+                <table class="roster-table align-middle w-100">
+                    <thead>
+                        <tr>
+                            <th style="width: 40%" th:text="#{label.name}"></th>
+                            <th style="width: 30%" th:text="#{label.origin}"></th>
+                            <th style="width: 30%" th:text="#{label.style}"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr th:each="char : ${characters}">
+                            <td class="fw-bold" th:text="${char.name}"></td>
+                            <td th:text="${char.origin}"></td>
+                            <td class="py-3 text-secondary">
+                                <small th:text="${char.style}"></small>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="additional-info-card rounded p-3 m-5">
+                <h3 class="border-bottom p-2 m-3 text-start">Additional Info</h3>
+                <p>Coming Soon ...</p>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="mt-auto">
+    <footer th:replace="~{fragments/footer :: footer}"></footer>
+</div><th:block th:replace="fragments/base :: assetsScripts"></th:block>
+</body>
+</html>

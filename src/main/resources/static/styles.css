@@ -14,9 +14,10 @@ body{
 }
 .players-card{
     padding:20px;
-    background:#fff;
     border-radius:8px;
-    box-shadow:0 6px 18px rgba(0,0,0,0.06);
+    box-shadow: none !important;
+    background: transparent !important;
+    border: none !important;
 }
 .status-badge-online{
     background: #198754;
@@ -34,4 +35,29 @@ body{
 }
 .navbar-brand{
     font-weight:700;
+}
+
+.table {
+    background-color: transparent !important;
+}
+
+.table-hover tbody tr:hover {
+    background-color: transparent !important;
+}
+
+.app-container, .about-card, .description-card, .features-card, .roster-card, .additional-info-card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+    background: #f0f0f0;
+}
+
+.app-container:hover {
+    border-color: #000 !important;
+    box-shadow: 0 0 20px #000
+}
+
+.description-card:hover, .features-card:hover, .roster-card:hover, .additional-info-card:hover {
+    border-color: #ff0000 !important;
+    box-shadow: 0 0 20px #ff0000;
+    background: #fff;
 }

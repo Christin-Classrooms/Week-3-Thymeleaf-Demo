@@ -3,20 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <title>Players</title>
-    <div th:insert="fragments/base :: assetsHead"></div>
+    <th:block th:replace="fragments/base :: assetsHead"></th:block>
 </head>
-<body>
+<body class="d-flex flex-column min-vh-100">
 <nav th:replace="fragments/navbar :: navbar"></nav>
 
-<div class="app-container">
-    <div class="app-header text-center">
+<div class="app-container text-center rounded p-4" style="width: 800px">
+    <div class="app-header text-center p-3">
         <h2>Players</h2>
         <p class="text-muted">Showing <span th:text="${total}">0</span> players</p>
     </div>
 
-    <div class="players-card">
+    <div class="players-card rounded">
         <div class="table-responsive">
-            <table class="table align-middle">
+            <table class="table align-middle table-hover">
                 <thead>
                 <tr>
                     <th scope="col">#</th>
@@ -41,6 +41,9 @@
     </div>
 </div>
 
-<div th:insert="fragments/base :: assetsScripts"></div>
+<div class="mt-auto">
+    <footer th:replace="~{fragments/footer :: footer}"></footer>
+</div>
+<th:block th:replace="fragments/base :: assetsScripts"></th:block>
 </body>
 </html>
