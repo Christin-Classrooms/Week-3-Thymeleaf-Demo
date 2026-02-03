@@ -15,7 +15,8 @@ body{
     font-family: 'Segoe UI', sans-serif;
 }
 .container {
-    max-width: 600px;
+    width: 95%;          /* Occupy most of the screen on mobile */
+    max-width: 900px;    /* Allow it to be wider for 3 horizontal cards */
     margin: 50px auto;
     padding: 40px;
     background-color: #1a1a1a; /* Slightly lighter card background */
@@ -35,6 +36,9 @@ h1 {
 }
 .game-title{
     margin-top: 0;
+}
+.game-title span{
+    color: #ff3e3e;
 }
 
 h3 {
@@ -57,6 +61,101 @@ li {
 li strong {
     color: #ffffff;
     display: block;
+}
+
+/* Container for the 3 boxes */
+.fighter-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    width: 100%;
+    justify-content: center;
+    align-content: center;
+    padding: 10px 0; /* Adds space so the top border isn't cut off when it moves up */
+}
+
+.fighter-card {
+    box-sizing: border-box; /* Ensures border stays inside the clip-path */
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    /* REMOVED height: 200px; - Let aspect-ratio handle it for better responsiveness */
+    background-color: #000;
+    border: 1px solid #333;
+    position: relative;
+    overflow: hidden; /* This stays here to keep the image inside the card */
+    cursor: pointer;
+    /* Slight adjustment: ensure the clip-path doesn't clip the 1px border too aggressively */
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 85% 100%, 0 100%);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+/* THE IMAGE: Now visible but low opacity when not hovered */
+.fighter-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.15; /* Translucent when idle */
+    transition: opacity 0.5s ease, filter 0.5s ease;
+    z-index: 2; /* Move behind the name */
+    filter: grayscale(100%); /* Optional: makes the idle state look more 'ghostly' */
+}
+
+.fighter-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* This forces the image to fill the 250px height perfectly */
+    object-position: center top;
+    object-position: center 15%; /* Keeps the face in frame */
+    display: block;
+}
+
+/* THE NAME: Always on top, centered */
+.fighter-name {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: 900;
+    text-transform: uppercase;
+    font-style: italic;
+    font-size: 1rem;
+    z-index: 2; /* Keep name above the translucent image */
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8); /* Ensures text is readable over the image */
+}
+
+/* --- HOVER STATES --- */
+
+.fighter-card:hover {
+    border-color: #ff3e3e;
+    border-width: 2px; /* Slightly thicker on hover makes it more visible */
+    transform: translateY(-8px); /* Move it up slightly more */
+    z-index: 10; /* Ensures the hovered card sits 'on top' of everything else */
+}
+
+/* Full color and full opacity on hover */
+.fighter-card:hover .fighter-overlay {
+    opacity: 1;
+    filter: grayscale(0%);
+}
+
+/* Hide the name or lift it up when hovering */
+.fighter-card:hover .fighter-name {
+    opacity: 0;
+    transform: scale(1.2); /* Slight zoom effect on the text before it vanishes */
+}
+
+/* Responsive fix: If screen is small, stack them */
+@media (max-width: 768px) {
+    .fighter-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 .footer {

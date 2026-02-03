@@ -8,7 +8,7 @@
 <body>
 
     <div class="container">
-        <h1 class="game-title">Tekken Reborn</h1>
+        <h1 class="game-title">Tekken <span>Reborn</span></h1>
         
         <div class="game-description">
             <p>
@@ -27,6 +27,31 @@
                 <li><strong>Rollback Netcode:</strong> Experience lag-free battles against rivals worldwide.</li>
                 <li><strong>Interactive Stages:</strong> Destroy stage walls and floors to expand the fighting ground.</li>
             </ul>
+        </div>
+
+<!--        character boxes-->
+        <h3>The Legendary Trio</h3>
+        <div class="fighter-grid">
+            <div class="fighter-card">
+                <div class="fighter-overlay">
+                    <img th:src="@{/images/jin.webp}" alt="Jin" class="fighter-img">
+                </div>
+                <div class="fighter-name">Jin Kazama</div>
+            </div>
+
+            <div class="fighter-card">
+                <div class="fighter-overlay">
+                    <img th:src="@{/images/kazuya.webp}" alt="Kazuya" class="fighter-img">
+                </div>
+                <div class="fighter-name">Kazuya Mishima</div>
+            </div>
+
+            <div class="fighter-card">
+                <div class="fighter-overlay">
+                    <img th:src="@{/images/king.webp}" alt="King" class="fighter-img">
+                </div>
+                <div class="fighter-name">King</div>
+            </div>
         </div>
 
         <div class="footer">
