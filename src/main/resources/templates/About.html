@@ -1,0 +1,41 @@
+<!doctype html>
+<html
+	lang="en"
+	xmlns:th="http://www.thymeleaf.org"
+>
+	<head>
+		<meta charset="UTF-8" />
+		<title>About - Tekken Reborn!!!</title>
+		<div th:insert="fragments/base :: assetsHead"></div>
+	</head>
+	<body>
+		<nav th:replace="fragments/navbar :: navbar"></nav>
+
+		<div class="app-container">
+			<div class="app-header text-center">
+				<h1>Tekken Reborn!!!</h1>
+				<p class="text-muted">Even more Tekken than you can swing a cat at!</p>
+				<p><i>please don't swing cats.</i></p>
+			</div>
+
+			<div class="players-card">
+				<h3>About the Game</h3>
+				<p>Tekken Reborn!!! is most certainly a Tekken game!</p>
+				<p>I don't think I ever played any Tekken game more than once, I was a SNES kid, so Street Fighter and Mortal Kombat were my jam! But Tekken is definitely a name I recognized, so Tekken Reborn!!! must mean it's so good that they needed to rebirth it!</p>
+				<p>Definitely a better verb than Regurgitad, Rekoagulated, or Wrecktified.</p>
+			</div>
+
+			<div class="players-card mt-4">
+				<h3>Key Features</h3>
+				<ul class="list-group list-group-flush">
+					<li class="list-group-item"><strong>Punching!</strong> See someone you don't like? Kick them with your fist!</li>
+					<li class="list-group-item"><strong>Kicking!</strong> If your arms get tired, punch them with your feet!</li>
+					<li class="list-group-item"><strong>More than 64 colors!</strong> Pretty certain it does, I think this was post-Dreamcast?</li>
+					<li class="list-group-item"><strong>It will confuse gramma!</strong> Unless you have a really cool Gramma!</li>
+				</ul>
+			</div>
+		</div>
+
+		<div th:insert="fragments/base :: assetsScripts"></div>
+	</body>
+</html>
