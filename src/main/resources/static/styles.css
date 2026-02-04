@@ -35,3 +35,75 @@ body{
 .navbar-brand{
     font-weight:700;
 }
+.about-page {
+    min-height: 100vh;
+    background: radial-gradient(
+        circle at top,
+        #1a1a1a,
+        #000000 70%
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.about-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+.about-card {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+    padding: 40px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 30px rgba(13, 110, 253, 0.25);
+}
+
+.about-card h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: var(--brand);
+    letter-spacing: 2px;
+}
+
+.about-card p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.about-features {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+}
+
+.about-features li {
+    margin: 10px 0;
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.about-highlight {
+    margin-top: 25px;
+    padding: 15px;
+    border: 1px solid var(--brand);
+    border-radius: 8px;
+    background: rgba(13, 110, 253, 0.15);
+    font-style: italic;
+}
