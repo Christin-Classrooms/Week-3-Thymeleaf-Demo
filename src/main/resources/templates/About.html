@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>About Page</title>
+    <div th:insert="fragments/base :: assetsHead"></div>
+</head>
+<body>
+
+    <nav th:replace="fragments/navbar :: navbar"></nav>
+    <div class="app-container text-center">
+        <div class="players-card">
+            <h1>Tekken Reborn</h1>
+            <p class="text-muted">Welcome to the Tekken Reborn About Page where you can find all the information about the game and the wonderful team that's building it!</p>
+            <img th:src="@{/images/tekkenwiki.jpg}">
+            <h2 class="text-muted"> Thank you from the Tekken Reborn Team! </h2>    
+            <p class="text-muted">As a fans of the Fighting Genre we are always looking for ways to improve the game, community, and services that we provide our users</p>
+                                                <p class="text-muted">Here are upcoming changes, stay tuned!</p>
+            <ul class="text-muted">
+                <li>New ELO System</li>
+                <li>Dynamic Maps</li>
+                <li>Lower Latency</li>
+                <li>Better Bots</li> 
+        </div>
+    </div>
+
+    <div th:insert="fragments/base :: assetsScripts"></div>
+</body>
+</html>
