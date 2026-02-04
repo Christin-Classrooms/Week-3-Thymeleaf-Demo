@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>About Page</title>
+    <div th:insert="fragments/base :: assetsHead"></div>
+</head>
+
+<body>
+
+    <nav th:replace="fragments/navbar :: navbar"></nav>
+    <div class="app-container text-center">
+        <div class="players-card">
+            <h1>Tekken Reborn</h1>
+            <p>An epic fighting game where legendary warriors clash...</p>
+            <p>Master the art of combat, unleash devastating combos, and prove your might in the ultimate test of
+                skill, strategy, and strength.</p>
+            <p>Choose from a diverse roster of fighters, each with unique abilities, fighting styles, and backstories.
+                Whether you're a seasoned pro or a newcomer to the series, there's a character for everyone to master.
+            </p>
+            <p>With stunning visuals, intuitive controls, and deep, rewarding gameplay, Tekken Reborn brings the
+                intensity of the arcade to your fingertips.</p>
+            <p>Join the battle today and prove that you are the ultimate warrior!</p>
+        </div>
+    </div>
+
+    <div th:insert="fragments/base :: assetsScripts"></div>
+</body>
+
+</html>
