@@ -1,12 +1,13 @@
 package com.example.Thymeleaf.Demo.controllers;
 
-import com.example.Thymeleaf.Demo.Model.Player;
-import com.example.Thymeleaf.Demo.Service.PlayerService;
+import java.util.List;
+
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 
-import java.util.List;
+import com.example.Thymeleaf.Demo.Model.Player;
+import com.example.Thymeleaf.Demo.Service.PlayerService;
 
 @Controller
 public class PlayersController {

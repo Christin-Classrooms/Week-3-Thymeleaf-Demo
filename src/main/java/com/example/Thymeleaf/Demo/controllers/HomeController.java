@@ -10,7 +10,8 @@ public class HomeController {
     @GetMapping("/")
     public String getHomePage(Model model){
 
-        model.addAttribute("message", "Hello From Cpan 228 Java Code sent the text");
+        // model.addAttribute("message", "Hello From Cpan 228 Java Code sent the text");
+
         return "Home";
     }
 }
