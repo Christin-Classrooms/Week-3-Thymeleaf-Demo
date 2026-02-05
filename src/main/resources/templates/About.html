@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Tekken Reborn</title>
+    <link rel="stylesheet" th:href="@{/styles.css}">
+</head>
+
+<body>
+
+    <div th:replace="~{fragments/navbar :: navbar}"></div>
+
+
+    <div class="app-container">
+        <div class="app-header">
+            <h1>Tekken Reborn</h1>
+        </div>
+
+        <div class="players-card">
+            <p>
+                An epic fighting game where legendary warriors clash in intense one-on-one battles!!
+            </p>
+
+            <p>
+                Play your favourite characters from the Tekken franchise such as King, Law, Yoshimitsu, Kazuya, and many
+                more!!
+            </p>
+
+            <ul>
+                <li>Iconic fighters with classic and modern movesets and combos!</li>
+                <li>Classic and enhanced graphics and animations!</li>
+                <li>Different modes including Arcade, Online, Tournament, Tag Team, and the classic TEKKEN FORCE mode!!</li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+
+</html>
