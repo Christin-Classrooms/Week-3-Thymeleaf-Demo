@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>About Tekken Reborn</title>
+    <div th:insert="fragments/base :: assetsHead"></div>
+</head>
+<body>
+
+    <nav th:replace="fragments/navbar :: navbar"></nav>
+
+    <div class="app-container">
+        
+        <div class="app-header text-center">
+            <h2>About</h2>
+            <p class="text-muted">Information about the tournament</p>
+        </div>
+
+        <div class="players-card">
+            <h1>Tekken Reborn</h1>
+            
+            <div class="content mt-3">
+                <p class="lead">
+                    Welcome to the next evolution of the Iron Fist Tournament. 
+                    <strong>Tekken Reborn</strong> brings back the legendary warriors you know 
+                    while introducing a groundbreaking combat system.
+                </p>
+                
+                <p>
+                    Experience high-octane battles in dynamic environments where every hit counts. 
+                    Whether you prefer the lightning-fast strikes of the Mishima style or the 
+                    brute force of King's grappling, the arena awaits.
+                </p>
+
+                <h3 class="mt-4">Game Features:</h3>
+                <ul>
+                    <li><strong>Next-Gen Graphics:</strong> Unreal Engine 5 rendering.</li>
+                    <li><strong>Dynamic Stages:</strong> Destructible environments.</li>
+                    <li><strong>Legacy Roster:</strong> Over 30 returning characters.</li>
+                </ul>
+                
+                <div class="text-center mt-4">
+                    <a th:href="@{/}" class="btn btn-primary">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div th:insert="fragments/base :: assetsScripts"></div>
+</body>
+</html>
