@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Tekken Reborn</title>
+    <div th:insert="fragments/base :: assetsHead"></div>
+</head>
+<body>
+    <nav th:replace="fragments/navbar :: navbar"></nav>
+    
+    <!-- Main  -->
+    <div class="app-container">
+        <div class="about-highlight">
+            <h1 class="about-title">Tekken Reborn</h1>
+        </div>
+
+        <div class="players-card">
+            <section class="about-section">
+                <h2>About the Game</h2>
+                <p> 
+                    Tekken Reborn redefines the fighting game experience for the next generation of VR. 
+                    Built from the ground up for virtual reality, it delivers fast-paced, responsive combat 
+                    that puts you directly inside the arena. Face off as iconic fighters like Heihachi, Jin, 
+                    and Kazuya, and feel every strike as you battle opponents from around the world in intense, 
+                    skill-based one-on-one matches.
+                </p>
+            </section>
+
+            <section class="about-section">
+                <h2>Why Choose Tekken Reborn?</h2>
+                <ul class="features-list">
+                    <li><strong>Immersive VR Combat:</strong> Experience hand-to-hand combat from a first-person perspective</li>
+                    <li><strong>Advanced Fighting System:</strong> Execute precise combos, counters, and frame-perfect moves</li>
+                    <li><strong>Legendary Character Roster:</strong> Choose from 50+ fighters with distinct styles and techniques</li>
+                    <li><strong>Competitive Ranked Play:</strong> Test your skills online and climb the global leaderboard</li>
+                    <li><strong>Cinematic Story Mode:</strong> Relive the Mishima saga with next-gen visuals and VR storytelling</li>
+                </ul>
+            </section>
+
+            <section class="about-section">
+                <h2>Join Us Now</h2>
+                <p>
+                    From competitive veterans to newcomers stepping into VR for the first time, 
+                    Tekken Reborn is built for all fighters. Train in immersive practice modes, 
+                    challenge friends, or compete online in ranked matches. Step into the arena, 
+                    trust your instincts, and claim victory with the Iron Fist.
+                </p>
+            </section>
+        </div>
+    </div>
+
+    <!-- Scripts Fragment -->
+    <div th:insert="fragments/base :: assetsScripts"></div>
+</html>
