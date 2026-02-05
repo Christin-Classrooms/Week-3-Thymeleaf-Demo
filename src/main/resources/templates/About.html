@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>About Tekken Reborn</title>
+    <div th:insert="fragments/base :: assetsHead"></div>
+</head>
+
+<body>
+
+    <nav th:replace="fragments/navbar :: navbar"></nav>
+    <div class="app-container">
+        <div class="players-card">
+            <h1 style="color: var(--brand); margin-bottom: 20px;">Tekken Reborn</h1>
+
+            <div style="text-align: left;">
+                <p style="font-size: 1.1rem; line-height: 1.6; margin-bottom: 20px;">
+                    An epic fighting game where legendary warriors clash in intense battles across stunning arenas.
+                    Tekken Reborn brings together the most iconic fighters from around the world, each with their
+                    unique fighting styles and special moves that will keep you on the edge of your seat.
+                </p>
+
+                <h2 style="color: #495057; margin-top: 30px; margin-bottom: 15px;">Game Features</h2>
+                <ul style="font-size: 1rem; line-height: 1.8;">
+                    <li><strong>Dynamic Combat System:</strong> Master complex combos and devastating special moves</li>
+                    <li><strong>Diverse Roster:</strong> Choose from over 40 unique fighters with distinct abilities
+                    </li>
+                    <li><strong>Stunning Graphics:</strong> Experience next-gen visuals with realistic character models
+                    </li>
+                    <li><strong>Online Multiplayer:</strong> Battle players worldwide in ranked and casual matches</li>
+                    <li><strong>Story Mode:</strong> Uncover the dark secrets behind the King of Iron Fist Tournament
+                    </li>
+                </ul>
+
+                <div style="background: #e7f3ff; padding: 20px; border-radius: 8px; margin-top: 30px;">
+                    <h3 style="color: var(--brand); margin-top: 0;">Why Play Tekken Reborn?</h3>
+                    <p style="margin-bottom: 0;">
+                        Whether you're a veteran fighter or new to the arena, Tekken Reborn offers an unparalleled
+                        fighting experience. With its deep strategic gameplay, breathtaking visuals, and competitive
+                        online scene, every match is a chance to prove yourself as the ultimate champion. Join millions
+                        of players worldwide and write your legend in the annals of fighting game history!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div th:insert="fragments/base :: assetsScripts"></div>
+</body>
+
+</html>
