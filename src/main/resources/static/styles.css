@@ -35,3 +35,80 @@ body{
 .navbar-brand{
     font-weight:700;
 }
+
+/* About Page Styles */
+.tekken-logo {
+    max-width: 300px;
+    transition: transform 0.3s ease;
+}
+
+.tekken-logo:hover {
+    transform: scale(1.05);
+}
+
+.display-3 {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.list-group-item {
+    border-left: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.list-group-item:hover {
+    border-left-color: var(--brand);
+    background-color: #f8f9fa;
+    transform: translateX(5px);
+}
+
+.alert-info {
+    background: linear-gradient(135deg, #e7f1ff 0%, #d0e7ff 100%);
+    border-left: 4px solid var(--brand);
+}
+
+.lead {
+    font-size: 1.15rem;
+    font-weight: 300;
+}
+
+/* Carousel Styles */
+.carousel {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.carousel-img {
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 15px 20px;
+    border-radius: 8px;
+    backdrop-filter: blur(5px);
+}
+
+.carousel-caption h5 {
+    font-weight: 700;
+    font-size: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.carousel-caption p {
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 8%;
+}
+
+.carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
