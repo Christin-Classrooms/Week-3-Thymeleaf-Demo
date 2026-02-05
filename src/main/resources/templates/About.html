@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>About Tekken Reborn</title>
+    <div th:insert="fragments/base :: assetsHead"></div>
+</head>
+<body>
+
+<nav th:replace="fragments/navbar :: navbar"></nav>
+
+<div class="app-container text-center">
+    <div class="players-card">
+        <img th:src="@{/image1.png}"
+             alt="Community"
+             class="card-img">
+        <h1>Tekken Reborn</h1>
+        <p>
+            Tekken Reborn is a vibrant social interaction game where players come together
+            to help each other, teach, learn, and grow together. Build friendships, collaborate
+            on projects, and explore sustainable activities like gardening, animal care,
+            and production-based tasks.
+        </p>
+        <p>
+            Engage in a supportive community, share knowledge, and create meaningful experiences
+            while developing skills and nurturing creativity. Your contributions help the
+            community thrive!
+        </p>
+        <div class="status-badges">
+            <span class="status-badge-online">Active Community</span>
+            <span class="status-badge-offline">Join Today</span>
+        </div>
+    </div>
+</div>
+
+<div th:insert="fragments/base :: assetsScripts"></div>
+</body>
+</html>
+
