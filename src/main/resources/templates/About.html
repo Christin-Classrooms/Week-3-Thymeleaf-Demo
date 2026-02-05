@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About || Tekken Reborn</title>
+    <div th:insert="fragments/base :: assetsHead"></div>
+</head>
+<body>
+    <div th:replace="fragments/navbar :: navbar"></div>
+
+    <div class="container text-center mt-5">
+        <h1>Tekken Reborn</h1>
+            <ul>
+                <h2> What is Tekken Reborn?</h2>
+                <p class="text-muted">Tekken Reborn is a modern and reimagined version of the iconic fighting game series. </p>
+
+                <div>
+                    The game is entirely focused on skill-based combat, utilizing strategic movements and abilities which culminate in a cinematic one-on-one battle.
+                </div>
+                <img th:src="@{/images/VG-RP-Top10-Tekken-Characters-480p30.jpg}"
+                        alt="Tekken Reborn Image" 
+                        class="img-fluid my-4"/>
+                <div>
+                    Tekken is renowned for having a variety of iconic fighters, that to this day, still instill a feeling of nostalgia in players.
+                </div>
+            </ul>
+
+    </body>
+</html>
