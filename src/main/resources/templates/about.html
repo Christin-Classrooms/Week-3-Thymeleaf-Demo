@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>About | Tekken Reborn</title>
+    <th:block th:insert="fragments/base :: assetsHead"></th:block>
+</head>
+<body>
+
+<nav th:replace="fragments/navbar :: navbar"></nav>
+
+<div class="app-container">
+    <div class="players-card">
+        <h1 class="mb-3">Tekken Reborn</h1>
+
+        <p class="text-muted">
+            Tekken Reborn is a modern reboot of the legendary fighting franchise, built for fast reactions,
+            clean fundamentals, and flashy finishers. Each fighter has a distinct style, making every matchup
+            feel like its own strategy puzzle.
+        </p>
+
+        <p class="text-muted">
+            Whether you’re grinding ranked or playing with friends, Tekken Reborn rewards smart spacing,
+            tight timing, and confident decision-making—without losing the classic arcade energy.
+        </p>
+
+        <div class="mt-3">
+            <h4 class="mb-2">Highlights</h4>
+            <ul class="text-muted">
+                <li>Fluid combat and responsive movement</li>
+                <li>New arenas with cinematic effects</li>
+                <li>Training tools for combos and matchup practice</li>
+            </ul>
+        </div>
+
+        <div class="mt-4">
+            <a class="btn" th:href="@{/}">Back Home</a>
+        </div>
+    </div>
+</div>
+
+<th:block th:insert="fragments/base :: assetsScripts"></th:block>
+</body>
+</html>
