@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fighters</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; }
+    table { border-collapse: collapse; width: 80%; margin-top: 12px; }
+    th, td { border: 1px solid #aaa; padding: 10px; text-align: left; }
+    th { background: #f2f2f2; }
+  </style>
+</head>
+<body>
+
+<h1>Registered Fighters</h1>
+
+<p>
+  <a th:href="@{/fighters/create}">+ Add Fighter</a>
+</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Health</th>
+      <th>Damage</th>
+      <th>Resistance</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr th:if="${#lists.isEmpty(fighters)}">
+      <td colspan="4">No fighters registered yet.</td>
+    </tr>
+
+    <tr th:each="f : ${fighters}">
+      <td th:text="${f.name}"></td>
+      <td th:text="${f.health}"></td>
+      <td th:text="${f.damage}"></td>
+      <td th:text="${f.resistance}"></td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>
