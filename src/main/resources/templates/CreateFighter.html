@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Create Fighter</title>
+    <div th:insert="fragments/base :: assetsHead"></div>
+</head>
+
+<body>
+    <header>
+        <nav th:replace="fragments/navbar :: navbar"></nav>
+    </header>
+
+    <main>
+        <div class="app-container">
+            <div class="app-header text-center">
+                <h2>Create Fighter</h2>
+            </div>
+
+            <div class="card-body">
+                <!-- success message -->
+                <div th:if="${success}" class="alert alert-success" th:text="${success}"></div>
+                <!-- error message -->
+                <div th:if="${errorMessage}" class="alert alert-danger" th:utext="${errorMessage}"></div>
+
+                <form th:action="@{/create-fighter}" method="post">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Name *</label>
+                        <input type="text" class="form-control" id="name" name="name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="health" class="form-label">Health *</label>
+                        <div class="form-text">Must be more than 1000 but less than 1500</div>
+                        <input type="number" class="form-control" id="health" name="healthStr" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="damage" class="form-label">Damage *</label>
+                        <div class="form-text">Must be less than 100</div>
+                        <input type="number" class="form-control" id="damage" name="damageStr" required>
+                    </div>
+                    <div> 
+                        <label for="resistance" class="form-label">Resistance *</label>
+                        <div class="form-text">Must be between 0 and 10</div>
+                        <input type="number" class="form-control" id="resistance" name="resistanceStr" required>
+                    </div>
+                    <div class="submit-container">
+                        <button type="submit" class="btn btn-primary">Create Fighter</button>
+                        <a th:href="@{/fighters}" class="btn btn-secondary">View All Fighters</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div th:insert="fragments/base :: assetsScripts"></div>
+    </footer>
+</body>
+</html>

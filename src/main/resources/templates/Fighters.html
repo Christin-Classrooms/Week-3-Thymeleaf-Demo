@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Fighter List</title>
+    <div th:insert="fragments/base :: assetsHead"></div>
+</head>
+
+<body>
+    <header>
+        <nav th:replace="fragments/navbar :: navbar"></nav>
+    </header>
+
+    <main>
+        <div class="app-container">
+            <div class="app-header text-center">
+                <h2>Fighter List</h2>
+                <a th:href="@{/create-fighter}" class="btn btn-primary">Create New Fighter</a>
+            </div>
+
+            <div class="card-body">
+                <!-- success message -->
+                <div th:if="${success}" class="alert alert-success" th:text="${success}"></div>
+
+                <div th:if="${fighters.isEmpty()}" class="alert alert-info">No fighters available.</div>
+            </div>
+
+            <div th:unless="${fighters.isEmpty()}">
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Health</th>
+                            <th>Damage</th>
+                            <th>Resistance</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr th:each="fighter : ${fighters}">
+                            <td th:text="${fighter.name}">Fighter Name</td>
+                            <td th:text="${fighter.health}">Health</td>
+                            <td th:text="${fighter.damage}">Damage</td>
+                            <td th:text="${fighter.resistance}">Resistance</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="fighter-total">Total Fighters: <span th:text="${fighters.size()}"></span></p>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <div th:insert="fragments/base :: assetsScripts"></div>
+    </footer>
+</body>
+</html>

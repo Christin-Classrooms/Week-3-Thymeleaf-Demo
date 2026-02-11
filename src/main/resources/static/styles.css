@@ -39,3 +39,10 @@ body{
 .about-container h1 {
     text-align: center;
 }
+
+.submit-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 20px;
+}
