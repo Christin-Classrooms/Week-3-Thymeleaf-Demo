@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Create Fighter</title>
+  <style>
+    .error { color: #b00020; font-size: 0.95rem; }
+    .field { margin-bottom: 12px; }
+    input { padding: 6px; width: 260px; }
+  </style>
+</head>
+<body>
+<h2>Fighter Registration</h2>
+
+<form th:action="@{/fighters/create}" th:object="${fighter}" method="post">
+
+  <div class="field">
+    <label>Name</label><br>
+    <input type="text" th:field="*{name}" placeholder="Enter fighter name">
+    <div class="error" th:if="${#fields.hasErrors('name')}" th:errors="*{name}"></div>
+  </div>
+
+  <div class="field">
+    <label>Health (1001–1499)</label><br>
+    <input type="number" th:field="*{health}" placeholder="e.g., 1200">
+    <div class="error" th:if="${#fields.hasErrors('health')}" th:errors="*{health}"></div>
+  </div>
+
+  <div class="field">
+    <label>Damage (&lt; 100)</label><br>
+    <input type="number" th:field="*{damage}" placeholder="e.g., 85">
+    <div class="error" th:if="${#fields.hasErrors('damage')}" th:errors="*{damage}"></div>
+  </div>
+
+  <div class="field">
+    <label>Resistance (0.0–10.0, double)</label><br>
+    <input type="text" th:field="*{resistance}" placeholder="e.g., 7.5">
+    <div class="error" th:if="${#fields.hasErrors('resistance')}" th:errors="*{resistance}"></div>
+  </div>
+
+  <button type="submit">Register Fighter</button>
+  <a th:href="@{/fighters/list}" style="margin-left:10px;">View Fighters</a>
+</form>
+
+</body>
+</html>

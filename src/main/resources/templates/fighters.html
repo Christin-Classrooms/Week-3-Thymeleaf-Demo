@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Fighters</title>
+  <style>
+    table { border-collapse: collapse; width: 70%; }
+    th, td { border: 1px solid #ddd; padding: 8px; }
+    th { background: #f3f3f3; }
+  </style>
+</head>
+<body>
+<h2>Registered Fighters</h2>
+
+<a th:href="@{/fighters/create}">Create New Fighter</a>
+
+<table style="margin-top:12px;">
+  <thead>
+  <tr>
+    <th>Name</th>
+    <th>Health</th>
+    <th>Damage</th>
+    <th>Resistance</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr th:each="f : ${fighters}">
+    <td th:text="${f.name}"></td>
+    <td th:text="${f.health}"></td>
+    <td th:text="${f.damage}"></td>
+    <td th:text="${f.resistance}"></td>
+  </tr>
+  </tbody>
+</table>
+
+</body>
+</html>
